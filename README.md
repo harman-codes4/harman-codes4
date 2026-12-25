@@ -5,8 +5,8 @@
 **Full-Stack Developer · Security & Data Tooling · Punjab, India**
 
 [![GitHub](https://img.shields.io/badge/GitHub-harman--codes4-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harman-codes4)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/harman-8b6197380)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harmanhari.407@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harman-8b6197380/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](#contact)
 [![Views](https://komarev.com/ghpvc/?username=harman-codes4&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS)](https://github.com/harman-codes4)
 
 </div>
@@ -68,5 +68,6 @@
 ---
 
 <div align="center">
-  <sub><b>Harman</b> · Focused on Full-Stack Engineering, Security Analysis & Data Pipelines · Open to SWE Internships</sub>
+  <a id="contact"></a>
+  <sub><b>Harman</b> · <code>harmanhari.407@gmail.com</code> · Focused on Full-Stack Engineering, Security Analysis & Data Pipelines · Open to SWE Internships</sub>
 </div>
