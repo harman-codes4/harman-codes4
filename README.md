@@ -62,10 +62,9 @@
 ## 📈 Contribution Activity Graph
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=harman-codes4&theme=github-compact&hide_border=true&area=true" width="100%" alt="Activity Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=harman-codes4&theme=github_dark" width="48%" alt="Most Commit Language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=harman-codes4&theme=github_dark" width="48%" alt="Productive Time" />
 </div>
-
----
 
 <div align="center">
   <a id="contact"></a>
