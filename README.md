@@ -32,3 +32,12 @@ Software Developer & CS Student building full-stack web apps, security/analysis 
 - **GitHub:** [@harman-codes4](https://github.com/harman-codes4)
 - **LinkedIn:** [Add your LinkedIn URL here]
 - **Email:** your.email@example.com
+
+
+
+
+### 📊 GitHub Stats
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=harman-codes4&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harman-codes4&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+</p>
