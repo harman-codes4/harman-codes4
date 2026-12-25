@@ -14,3 +14,21 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+# Hi, I'm Harman 👋
+
+Software Developer & CS Student building full-stack web apps, security/analysis tools, and data-driven projects. Always learning, shipping, and open to internships & collaborations.
+
+### 🚀 Featured Projects
+- **[CivicEye-AI](https://github.com/harman-codes4/CivicEye-AI)** — AI-powered civic issue reporting and monitoring platform (`TypeScript`)
+- **[provenance-j](https://github.com/harman-codes4/provenance-j)** — Java-based tool for analyzing version changes, suspicious code patterns & security risks (`Java`)
+- **[Hospital Management System](https://github.com/harman-codes4/hospital-manage)** — End-to-end system for managing patient records, doctors, and appointments (`JavaScript`, `MySQL`)
+- **[Spotify Data Analysis](https://github.com/harman-codes4/Spotify_Pandas_Project)** — Data cleaning, exploration & visualization using Pandas & NumPy (`Python`)
+
+### 🛠️ Tech Stack
+![Tech Stack](https://skillicons.dev/icons?i=ts,js,react,html,css,java,py,mysql,git,github)
+
+### 📫 Connect with Me
+- **GitHub:** [@harman-codes4](https://github.com/harman-codes4)
+- **LinkedIn:** [Add your LinkedIn URL here]
+- **Email:** your.email@example.com
