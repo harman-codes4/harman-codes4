@@ -1,25 +1,38 @@
-# Hi, I'm Harman 👋
+<div align="center">
 
-**Software Developer & CS Student** building full-stack web apps, security/analysis tools, and data-driven projects.  
-Focused on clean code, real-world utility, and shipping products. Open to internships & collaborations.
+# Harman
+**Software Engineer & Full-Stack Developer**  
+Building scalable web apps, code-analysis tools, and data pipelines.
 
-[![GitHub](https://img.shields.io/badge/GitHub-harman--codes4-181717?style=for-the-badge&logo=github)](https://github.com/harman-codes4)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/YOUR-LINKEDIN-USERNAME)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@gmail.com)
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN-USERNAME)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/harman-codes4)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@gmail.com)
+
+</div>
 
 ---
 
-### 🚀 Featured Projects
+### Selected Work
 
-| Project | Description | Stack |
+| Project | What it does | Tech |
 | :--- | :--- | :--- |
-| **[CivicEye-AI](https://github.com/harman-codes4/CivicEye-AI)** | AI-powered civic issue reporting and monitoring platform | `TypeScript` |
-| **[provenance-j](https://github.com/harman-codes4/provenance-j)** | Tool for analyzing version changes, suspicious code patterns & security risks | `Java` |
-| **[Hospital Management](https://github.com/harman-codes4/hospital-manage)** | End-to-end system for managing patient records, doctors & appointments | `JavaScript` `MySQL` |
-| **[Spotify Data Analysis](https://github.com/harman-codes4/Spotify_Pandas_Project)** | Data cleaning, exploration & visualization using Pandas & NumPy | `Python` |
+| **[CivicEye-AI](https://github.com/harman-codes4/CivicEye-AI)** | AI-powered civic issue reporting & infrastructure monitoring platform | `TypeScript` |
+| **[provenance-j](https://github.com/harman-codes4/provenance-j)** | Version-change analyzer detecting suspicious code patterns & security risks | `Java` |
+| **[hospital-manage](https://github.com/harman-codes4/hospital-manage)** | Full-stack management system for patients, doctors & appointments | `JavaScript` · `MySQL` |
+| **[Spotify Analysis](https://github.com/harman-codes4/Spotify_Pandas_Project)** | Data cleaning, exploratory analysis & visualization pipeline | `Python` · `Pandas` |
 
 ---
 
-### 🛠️ Tech Stack
+### Focus & Stack
 
-![Tech Stack](https://skillicons.dev/icons?i=ts,js,react,html,css,java,py,mysql,git,github)
+- **Currently building:** Full-stack web applications & developer tooling
+- **Languages:** TypeScript, JavaScript, Java, Python, SQL
+- **Web & Data:** React, HTML/CSS, MySQL, Pandas, NumPy
+- **Tools:** Git, GitHub
+
+<div align="center">
+<br/>
+<sub>Open to SWE internships, freelance work & open-source collaboration.</sub>
+</div>
